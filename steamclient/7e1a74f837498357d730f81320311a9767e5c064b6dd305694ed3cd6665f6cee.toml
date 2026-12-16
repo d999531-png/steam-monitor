@@ -1,0 +1,100 @@
+
+[IClientApps]
+interface_id = 8
+vtable_rva = "0x15239A8"
+
+[IClientUtils]
+interface_id = 4
+vtable_rva = "0x1521FA0"
+
+[IClientUtils.GetAppID]
+method_index = 19
+funcHash = "0x09607EC0"
+wrapper_rva = "0x83DB20"
+fencepost = "0x0AFF7152"
+argc = 0
+
+[IClientUtils.GetAPICallResult]
+method_index = 24
+funcHash = "0x2D3D397B"
+wrapper_rva = "0x839860"
+fencepost = "0x2EE05B1E"
+argc = 3
+
+[IClientUser]
+interface_id = 1
+vtable_rva = "0x151C4E8"
+
+[IClientUser.GetSteamID]
+method_index = 10
+funcHash = "0xD6FC3200"
+wrapper_rva = "0x876620"
+fencepost = "0xD7058CA5"
+argc = 0
+
+[IClientUser.GetAppOwnershipTicketExtendedData]
+method_index = 106
+funcHash = "0xC7E71244"
+wrapper_rva = "0x83EDC0"
+fencepost = "0xC844D740"
+argc = 2
+
+[IClientUser.GetAuthSessionTicket]
+method_index = 111
+funcHash = "0xC9AFAD04"
+wrapper_rva = "0x840610"
+fencepost = "0xCA14171B"
+argc = 1
+
+[IClientUser.GetAuthSessionTicketV3]
+method_index = 114
+funcHash = "0x6241FE6B"
+wrapper_rva = "0x840FA0"
+fencepost = "0x62ADCAA0"
+argc = 1
+
+[IClientUser.RequestEncryptedAppTicket]
+method_index = 121
+funcHash = "0x25D6BB1C"
+wrapper_rva = "0x9429D0"
+fencepost = "0x2646F563"
+argc = 2
+
+[IClientUser.GetEncryptedAppTicket]
+method_index = 122
+funcHash = "0xE0468CB5"
+wrapper_rva = "0x851950"
+fencepost = "0xE0B84102"
+argc = 1
+
+[IClientMatchmaking]
+interface_id = 6
+vtable_rva = "0x15230E0"
+
+[IClientMatchmaking.JoinLobby]
+method_index = 14
+funcHash = "0x7BB1BFF6"
+wrapper_rva = "0x92F6F0"
+fencepost = "0x7D990EAC"
+argc = 1
+
+[IClientMatchmaking.GetNumLobbyMembers]
+method_index = 17
+funcHash = "0xA1C0B074"
+wrapper_rva = "0x868A30"
+fencepost = "0xA3A8BC2D"
+argc = 1
+
+[IClientMatchmaking.GetLobbyMemberByIndex]
+method_index = 18
+funcHash = "0x227E43A5"
+wrapper_rva = "0x861DB0"
+fencepost = "0x24668E5F"
+argc = 2
+
+[IClientMatchmaking.GetLobbyOwner]
+method_index = 37
+funcHash = "0x64EF5ABE"
+wrapper_rva = "0x862290"
+fencepost = "0x66E4EFAE"
+argc = 1
